@@ -1,0 +1,1 @@
+memberSearchIndex = [{"p":"edu.ncsu.csc216.product_backlog.model.io","c":"ProductsReader","l":"ProductsReader()","u":"%3Cinit%3E()"},{"p":"edu.ncsu.csc216.product_backlog.model.io","c":"ProductsReader","l":"readProductsFile(String)","u":"readProductsFile(java.lang.String)"}];updateSearchResults();
